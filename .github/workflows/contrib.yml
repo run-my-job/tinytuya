@@ -1,14 +1,11 @@
 name: Contrib Test
 
-on:
-  push:
-  pull_request:
-  workflow_dispatch:
+on: push
 
 jobs:
   tests:
     name: "Python ${{ matrix.python-version }}"
-    runs-on: "ubuntu-22.04"
+    runs-on: "puzl-ubuntu-22.04"
 
     strategy:
       matrix:
